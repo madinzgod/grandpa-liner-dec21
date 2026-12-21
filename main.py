@@ -1,8 +1,9 @@
 import os
 
 LINE = (
-    "HAPPY BIRTHDAY SWEETHEART. Sorry for shouting, caps lock is stuck "
-    "and so is the garage door. Your present is in there. Love, Grandpa"
+    "HAPPY BIRTHDAY SWEETHEART. Sorry for shouting, caps lock is stuck, "
+    "and so is the garage door. Your present is in there. "
+    "Bring WD-40. Love, Grandpa"
 )
 
 
