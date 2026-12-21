@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Sweetheart, I finally beat Grandma at Scrabble. She says 'qi' isn't "
-    "a word. The dictionary and I are sleeping on the couch. Love, Grandpa"
+    "HAPPY BIRTHDAY SWEETHEART. Sorry for shouting, caps lock is stuck "
+    "and so is the garage door. Your present is in there. Love, Grandpa"
 )
 
 
