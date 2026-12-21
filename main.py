@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Hi honey, I joined the gym. The trainer asked my goals. "
-    "I said: get up from this chair without sound effects. Love, Grandpa"
+    "Sweetheart, I finally beat Grandma at Scrabble. She says 'qi' isn't "
+    "a word. The dictionary and I are sleeping on the couch. Love, Grandpa"
 )
 
 
