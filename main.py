@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Hi honey, I asked Alexa to call you. She ordered cat food. "
-    "We don't have a cat. Anyway, call Grandpa."
+    "Hi honey, I joined the gym. The trainer asked my goals. "
+    "I said: get up from this chair without sound effects. Love, Grandpa"
 )
 
 
